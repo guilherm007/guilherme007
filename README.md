@@ -1,10 +1,10 @@
-# Olá! Eu sou o Guilherme 👋
+# Olá! Eu sou o Guilherme 
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-💻 Formação em Tecnologia da Informação  
-🚀 Buscando minha primeira oportunidade na área de TI  
+Estudante de Análise e Desenvolvimento de Sistemas  
+Formação em Tecnologia da Informação  
+Buscando minha primeira oportunidade na área de TI  
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML
 - CSS
@@ -17,21 +17,21 @@
 - Next.js
 - Git e GitHub
 
-## 🚀 Projetos
+## Projetos
 
-### 👟 StepX
+### StepX
 Marketplace de tênis desenvolvido com HTML, CSS, Bootstrap, PHP e MySQL.
 
-### ✅ To-Do List
+### To-Do List
 Aplicação para gerenciamento de tarefas utilizando HTML, CSS e JavaScript.
 
-### 🏆 CompetiPlay
+### CompetiPlay
 Plataforma de torneios online desenvolvida com PHP e Bootstrap.
 
-### 👥 TeamHub
+### TeamHub
 Sistema para gerenciamento de times com autenticação e banco de dados MySQL.
 
-## 📚 Atualmente estudando
+## Atualmente estudando
 
 - React
 - Next.js
@@ -39,6 +39,6 @@ Sistema para gerenciamento de times com autenticação e banco de dados MySQL.
 - PostgreSQL
 - Desenvolvimento Full Stack
 
-## 📫 Contato
+## Contato
 
 LinkedIn: coloque-seu-link-aqui
